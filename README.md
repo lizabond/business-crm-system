@@ -1,10 +1,8 @@
 # Business CRM System
 
-A customer relationship management platform designed to help businesses organize customer information, manage sales processes, and automate daily tasks.
+## Project Description
 
-##  Project Description
-
-Business CRM System is a CRM platform that allows businesses to manage customer data, organize interactions, track sales opportunities, and improve team productivity.
+Business CRM System is a customer relationship management platform designed to help businesses organize customer information, manage sales processes, and automate daily tasks.
 
 ## Main Features
 
@@ -12,24 +10,19 @@ Business CRM System is a CRM platform that allows businesses to manage customer 
 - Company profiles and customer information
 - Sales pipeline management
 - Task and reminder management
-- Employee responsibilities and task assignment
+- Employee responsibilities
 - Customer status tracking
 - Refusal reasons and interaction history
 - Reports and business activity monitoring
 
-##  Purpose
+## Purpose
 
-The system aims to improve customer service, organize teamwork, monitor sales opportunities, and increase overall operational efficiency.
+The system helps businesses improve customer service, organize teamwork, monitor sales opportunities, and increase operational efficiency.
 
 ## Technologies
 
-The project is intended to use the following technologies and components:
+The project is intended to use a web interface, backend services, REST API, and a database.
 
-- Web interface
-- Backend services
-- REST API
-- Database
-
-## 📂 Project Status
+## Project Status
 
 The project is currently under development.
