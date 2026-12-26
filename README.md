@@ -15,7 +15,7 @@ Business CRM System is a customer relationship management platform designed to h
 - Refusal reasons and interaction history
 - Reports and business activity monitoring
 
-## Purpose
+## Purpose.
 
 The system helps businesses improve customer service, organize teamwork, monitor sales opportunities, and increase operational efficiency.
 
