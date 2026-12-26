@@ -21,7 +21,6 @@ The system helps businesses improve customer service, organize teamwork, monitor
 
 ## Technologies
 
-SCRUM-8 #in-progress #time 1h 20m Додано логіку відновлення пароля
 
 The project is intended to use a web interface, backend services, REST API, and a database.
 
